@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- The page itself can't load anything from another server: no fonts, no analytics, nothing. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Color Photo Hunt</title>
+  <meta name="description" content="A photo game for friends: everyone gets a color, goes out and photographs everything in it. No accounts, no tracking. The hunt lives in the link.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Color Photo Hunt">
+  <meta property="og:description" content="Everyone gets a color. Go out and find it.">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">
+      <img src="assets/favicon.svg" alt="" width="30" height="30">
+      Color Photo Hunt
+    </a>
+  </header>
+
+  <main>
+    <noscript>
+      <p class="card">Color Photo Hunt needs JavaScript to draw the colors. Everything runs in your browser, nothing is sent anywhere.</p>
+    </noscript>
+
+    <!-- Setup: create a new hunt -->
+    <section id="setup" class="view" hidden>
+      <div class="intro">
+        <h1 tabindex="-1">Everyone gets a color.<br>Go out and find it.</h1>
+        <p>A photo game for a walk through the city. Add your friends, draw a color for each of them and send the link to the group.</p>
+      </div>
+
+      <div class="card">
+        <div class="field">
+          <label for="title">Name your hunt <span class="optional">optional</span></label>
+          <input id="title" type="text" placeholder="Sunday in the old town" autocomplete="off">
+        </div>
+
+        <fieldset class="field">
+          <legend>Difficulty</legend>
+          <div class="segmented">
+            <label><input type="radio" name="level" value="easy"><span>Easy</span></label>
+            <label><input type="radio" name="level" value="medium" checked><span>Medium</span></label>
+            <label><input type="radio" name="level" value="hard"><span>Hard</span></label>
+          </div>
+          <div class="palette" id="palette" aria-hidden="true"></div>
+          <p class="hint" id="level-hint"></p>
+        </fieldset>
+
+        <div class="field">
+          <label for="player-name">Players <span class="optional" id="player-count"></span></label>
+          <form class="add-player" id="add-player-form">
+            <input id="player-name" type="text" placeholder="Name" autocomplete="off" autocapitalize="words" enterkeyhint="enter">
+            <button class="button" type="submit">Add</button>
+          </form>
+          <p class="hint" id="players-empty">Add at least one name to start.</p>
+          <ul class="players" id="players"></ul>
+          <p class="hint" id="players-hint" hidden>Tap a level to change it for just that player.</p>
+          <p class="hint" id="keep-hint" hidden>Players you don't change keep their color.</p>
+        </div>
+
+        <button class="button button-primary button-big" id="draw" type="button" disabled>Draw colors</button>
+      </div>
+
+      <ol class="steps">
+        <li><strong>Add your friends</strong> and choose how hard it should be.</li>
+        <li><strong>Draw the colors.</strong> Everyone gets their own.</li>
+        <li><strong>Send the link</strong>, head out and photograph everything in your color.</li>
+      </ol>
+    </section>
+
+    <!-- Hunt: what everyone sees when they open the link -->
+    <section id="hunt" class="view" hidden>
+      <div class="hunt-head">
+        <h1 id="hunt-title" tabindex="-1"></h1>
+        <p class="hunt-meta" id="hunt-meta"></p>
+        <!-- Only for whoever just drew, the sharing is further down -->
+        <p class="notice" id="notice" hidden>
+          <span id="notice-text"></span>
+          <button class="button button-primary" id="to-share" type="button">Send link</button>
+        </p>
+      </div>
+
+      <div class="chips" id="chips"></div>
+
+      <div class="card share" id="share">
+        <h2>Send it to your friends</h2>
+        <div class="share-body">
+          <input id="share-url" type="text" readonly aria-label="Link to this hunt">
+          <div class="share-main">
+            <button class="button button-primary" id="copy-link" type="button">Copy link</button>
+            <button class="button" id="share-native" type="button" hidden>Share…</button>
+          </div>
+          <p class="share-apps">
+            <span>Or send via</span>
+            <a id="share-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+            <a id="share-telegram" target="_blank" rel="noopener">Telegram</a>
+            <a id="share-email">Email</a>
+          </p>
+        </div>
+        <p class="hint" id="copy-status" role="status"></p>
+      </div>
+
+      <section class="tips">
+        <h2>Tips for the hunt</h2>
+        <ul>
+          <li><strong>Set a time limit.</strong> An hour or two is plenty for a walk through town.</li>
+          <li><strong>Agree on a number.</strong> Decide together how many photos everyone brings back.</li>
+          <li><strong>No filters.</strong> The color has to be out there for real, not added later.</li>
+          <li><strong>Look up and down.</strong> Doors, window frames, shop signs, street art, bikes and what people are wearing.</li>
+          <li><strong>Get close.</strong> A flake of paint or a single flower counts too.</li>
+          <li><strong>Agree on shades.</strong> Is coral still orange? Decide together how strict you are.</li>
+          <li><strong>Meet up at the end</strong> and swipe through each other's finds.</li>
+        </ul>
+      </section>
+
+      <div class="hunt-actions">
+        <button class="button" id="redraw" type="button">Draw new colors</button>
+        <button class="button" id="edit" type="button">Edit players</button>
+        <a class="button button-quiet" href="./">New hunt</a>
+      </div>
+    </section>
+
+    <!-- Shown when the hash can't be read, e.g. a link that got cut off -->
+    <section id="broken" class="view" hidden>
+      <div class="intro">
+        <h1 tabindex="-1">This link doesn't work.</h1>
+        <p>It was probably cut off while copying. Ask for the link again or start a new hunt.</p>
+      </div>
+      <a class="button button-primary button-big" href="./">Start a new hunt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Private by design.</strong> No accounts, no cookies, no server. The colors are drawn in your browser and the hunt is stored only in its link. Lose the link and it's gone.</p>
+    <p><a href="https://github.com/juliankaroliny/color-photo-hunt">Open source on GitHub</a></p>
+  </footer>
+
+  <template id="player-row">
+    <li class="player">
+      <span class="player-name"></span>
+      <button class="level-toggle" type="button"></button>
+      <button class="remove" type="button">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </li>
+  </template>
+
+  <template id="chip">
+    <article class="chip">
+      <div class="chip-swatch">
+        <h3 class="chip-player"></h3>
+        <!-- Covers the whole swatch, the icon only shows that it can be tapped -->
+        <button class="chip-sample" type="button">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="chip-body">
+        <div class="chip-title">
+          <p class="chip-name"></p>
+          <span class="chip-hex"></span>
+        </div>
+        <span class="chip-level"></span>
+        <p class="chip-label">Look for</p>
+        <ul class="chip-ideas"></ul>
+      </div>
+    </article>
+  </template>
+
+  <!-- One color over the whole screen, to hold the phone next to a find -->
+  <dialog class="sample" id="sample" aria-labelledby="sample-name">
+    <p class="sample-name" id="sample-name"></p>
+    <p class="sample-hint">Tap anywhere to close</p>
+  </dialog>
+</body>
+</html>

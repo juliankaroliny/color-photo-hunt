@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A piece of film, every frame a different color -->
+  <g transform="rotate(-10 32 32)">
+    <rect x="5" y="17" width="54" height="30" rx="3" fill="#1b1b1f" stroke="#f4f1ea" stroke-width="1.5"/>
+    <!-- Sprocket holes, drawn as dashed lines -->
+    <path d="M8 21h48.7M8 43h48.7" stroke="#f4f1ea" stroke-width="3" stroke-dasharray="3.2 3.3"/>
+    <rect x="9" y="24.5" width="21" height="15" rx="1.5" fill="#d9a520"/>
+    <rect x="34" y="24.5" width="21" height="15" rx="1.5" fill="#127c7c"/>
+  </g>
+</svg>

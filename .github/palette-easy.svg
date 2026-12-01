@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="146" viewBox="0 0 820 146" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="820" height="146" rx="16" fill="#f4f1ea"/>
+  <g transform="translate(20.0 20)">
+    <rect width="148.0" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h128.0a10 10 0 0 1 10 10v54h-148.0z" fill="#d7263d"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Red</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#D7263D</text>
+  </g>
+  <g transform="translate(178.0 20)">
+    <rect width="148.0" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h128.0a10 10 0 0 1 10 10v54h-148.0z" fill="#f28c28"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Orange</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#F28C28</text>
+  </g>
+  <g transform="translate(336.0 20)">
+    <rect width="148.0" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h128.0a10 10 0 0 1 10 10v54h-148.0z" fill="#f6c915"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Yellow</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#F6C915</text>
+  </g>
+  <g transform="translate(494.0 20)">
+    <rect width="148.0" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h128.0a10 10 0 0 1 10 10v54h-148.0z" fill="#2e9e4f"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Green</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#2E9E4F</text>
+  </g>
+  <g transform="translate(652.0 20)">
+    <rect width="148.0" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h128.0a10 10 0 0 1 10 10v54h-148.0z" fill="#2f6fde"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Blue</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#2F6FDE</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="146" viewBox="0 0 820 146" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="820" height="146" rx="16" fill="#f4f1ea"/>
+  <g transform="translate(20.0 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#d7263d"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Red</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#D7263D</text>
+  </g>
+  <g transform="translate(107.8 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#f28c28"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Orange</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#F28C28</text>
+  </g>
+  <g transform="translate(195.6 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#f6c915"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Yellow</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#F6C915</text>
+  </g>
+  <g transform="translate(283.3 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#2e9e4f"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Green</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#2E9E4F</text>
+  </g>
+  <g transform="translate(371.1 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#2f6fde"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Blue</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#2F6FDE</text>
+  </g>
+  <g transform="translate(458.9 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#8ccbf0"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Light Blue</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#8CCBF0</text>
+  </g>
+  <g transform="translate(546.7 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#7b3fa0"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Purple</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#7B3FA0</text>
+  </g>
+  <g transform="translate(634.4 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#f27bb0"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Pink</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#F27BB0</text>
+  </g>
+  <g transform="translate(722.2 20)">
+    <rect width="77.8" height="106" rx="10" fill="#fff" stroke="#e0dbd0"/>
+    <path d="M0 10a10 10 0 0 1 10-10h57.8a10 10 0 0 1 10 10v54h-77.8z" fill="#8b5a2b"/>
+    <text x="8" y="82" font-size="12" font-weight="700" fill="#1b1b1f">Brown</text>
+    <text x="8" y="97" font-size="10" fill="#6d6a63" font-family="ui-monospace, Menlo, Consolas, monospace">#8B5A2B</text>
+  </g>
+</svg>
